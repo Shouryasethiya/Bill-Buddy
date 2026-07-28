@@ -92,4 +92,6 @@ To run Bill-Buddy on your local machine, follow these steps.
         └── components.py          # Reusable UI components
 
 
-## Created By** Shourya Sethiya**
+
+
+## Created By **Shourya Sethiya**
